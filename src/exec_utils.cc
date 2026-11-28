@@ -1,4 +1,5 @@
 #include <cstring>
+#include <cerrno>
 
 #include <pwd.h>
 #include <grp.h>
